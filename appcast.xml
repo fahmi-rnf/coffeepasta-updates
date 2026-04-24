@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CoffeePasta Appcast Feed
+  Host file ini di GitHub public repo: fahmi-rnf/coffeepasta-updates
+  URL yang dipakai app: https://raw.githubusercontent.com/fahmi-rnf/coffeepasta-updates/main/appcast.xml
+
+  Cara update setiap rilis baru:
+  1. Build & Notarize .dmg
+  2. Jalankan: ./bin/sign_update CoffeePasta-vX.X.dmg (dari Sparkle package)
+     Hasilnya: sparkle:edSignature dan length
+  3. Upload .dmg ke GitHub Releases di repo ini
+  4. Update <item> di bawah dengan versi terbaru
+  5. Tambahkan versi lama ke bawahnya (opsional, untuk delta update)
+-->
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>CoffeePasta Updates</title>
+    <link>https://github.com/fahmi-rnf/coffeepasta-updates</link>
+    <description>CoffeePasta Changelog</description>
+    <language>en</language>
+
+    <!-- =============================================
+         VERSI TERBARU — update bagian ini tiap rilis
+         ============================================= -->
+    <item>
+      <title>CoffeePasta 1.0</title>
+      <sparkle:releaseNotesLink>
+        https://raw.githubusercontent.com/fahmi-rnf/coffeepasta-updates/main/release-notes/1.0.html
+      </sparkle:releaseNotesLink>
+      <pubDate>Thu, 24 Apr 2026 00:00:00 +0700</pubDate>
+      <sparkle:version>1</sparkle:version>               <!-- CFBundleVersion (integer) -->
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString> <!-- CFBundleShortVersionString -->
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/fahmi-rnf/coffeepasta-updates/releases/download/v1.0/CoffeePasta-1.0.dmg"
+        sparkle:edSignature="FdFOgDIUpOWu0mRfbjVkC/Q/p3Phjj8vVC0QbFgxMjI1XZ2ooDYVIqJJWVZfffzeWyeA/IcN+l962qJdat2+Bw=="
+        length="3987058"
+        type="application/octet-stream" />
+    </item>
+
+  </channel>
+</rss>
