@@ -1,17 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!--
-  CoffeePasta Appcast Feed
-  Host file ini di GitHub public repo: fahmi-rnf/coffeepasta-updates
-  URL yang dipakai app: https://raw.githubusercontent.com/fahmi-rnf/coffeepasta-updates/main/appcast.xml
-
-  Cara update setiap rilis baru:
-  1. Build & Notarize .dmg
-  2. Jalankan: ./bin/sign_update CoffeePasta-vX.X.dmg (dari Sparkle package)
-     Hasilnya: sparkle:edSignature dan length
-  3. Upload .dmg ke GitHub Releases di repo ini
-  4. Update <item> di bawah dengan versi terbaru
-  5. Tambahkan versi lama ke bawahnya (opsional, untuk delta update)
--->
 <rss version="2.0"
      xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
@@ -21,9 +8,6 @@
     <description>CoffeePasta Changelog</description>
     <language>en</language>
 
-    <!-- =============================================
-         VERSI TERBARU — update bagian ini tiap rilis
-         ============================================= -->
     <item>
       <title>CoffeePasta 1.0</title>
       <sparkle:releaseNotesLink>
