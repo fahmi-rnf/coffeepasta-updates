@@ -9,18 +9,18 @@
     <language>en</language>
 
     <item>
-      <title>CoffeePasta 1.1</title>
+      <title>CoffeePasta 1.2</title>
       <sparkle:releaseNotesLink>
-        https://raw.githubusercontent.com/fahmi-rnf/coffeepasta-updates/main/release-notes/1.1.html
+        https://raw.githubusercontent.com/fahmi-rnf/coffeepasta-updates/main/release-notes/1.2.html
       </sparkle:releaseNotesLink>
-      <pubDate>Thu, 24 Apr 2026 00:00:00 +0700</pubDate>
-      <sparkle:version>2</sparkle:version>               <!-- CFBundleVersion (integer) -->
-      <sparkle:shortVersionString>1.1</sparkle:shortVersionString> <!-- CFBundleShortVersionString -->
+      <pubDate>Fri, 14 Aug 2026 00:00:00 +0700</pubDate>
+      <sparkle:version>3</sparkle:version>               <!-- CFBundleVersion (integer) -->
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString> <!-- CFBundleShortVersionString -->
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/fahmi-rnf/coffeepasta-updates/releases/download/v1.1/CoffeePasta-1.1.dmg"
-        sparkle:edSignature="CbSshNc8JhRdWhFQ0uC7Cvmc59j+ENwOxnxp2IervQXvkC9zodMG3hGGiodmMa7mgEvCRjf7do/LhNGe0/VjCQ=="
-        length="3988001"
+        url="https://github.com/fahmi-rnf/coffeepasta-updates/releases/download/v1.2/CoffeePasta-1.2.dmg"
+        sparkle:edSignature="jGxCS0nQrJUhzlvS8PXR4KJTpiCFC68o1+eo6ZnDsNx+FDWJCpTpdP56vcWY6BVNqwVuxivhdGmY/UUwyT7SCg=="
+        length="4044567"
         type="application/octet-stream" />
     </item>
 

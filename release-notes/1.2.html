@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CoffeePasta 1.2</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      padding: 20px;
+      font: -apple-system-body;
+      line-height: 1.5;
+      color: CanvasText;
+      background: Canvas;
+    }
+    h1 { margin: 0 0 4px; font: -apple-system-title1; }
+    h2 { margin: 22px 0 8px; font: -apple-system-headline; }
+    p { margin: 6px 0 12px; }
+    ul { margin: 6px 0 12px; padding-left: 22px; }
+    li { margin: 6px 0; }
+    .version { color: #64748b; }
+    .notice {
+      margin-top: 20px;
+      padding: 12px 14px;
+      border: 1px solid #f59e0b;
+      border-radius: 10px;
+      background: color-mix(in srgb, #f59e0b 12%, transparent);
+    }
+    .notice strong { color: #b45309; }
+  </style>
+</head>
+<body>
+  <h1>CoffeePasta 1.2</h1>
+  <p class="version">Build 3 · August 14, 2026</p>
+  <p>This update focuses on memory efficiency, interface responsiveness, and a more reliable copy-and-paste experience.</p>
+  <h2>What's New</h2>
+  <ul>
+    <li>Clipboard images are now stored on disk, preventing the history list from keeping all image data in memory.</li>
+    <li>Image thumbnails, source application icons, and rich text now use caching for a faster and lighter clipboard list.</li>
+    <li>Item counting across the All, Pinned, and custom list tabs has been optimized.</li>
+    <li>The liquid glass appearance has been refined to use fewer system resources.</li>
+  </ul>
+  <h2>Improvements and Fixes</h2>
+  <ul>
+    <li>Image files and related cache entries are now cleaned up when an item is deleted or removed by the history limit.</li>
+    <li>Improved Queue Copy/Paste stability and Accessibility Permission handling.</li>
+    <li>Reduced unnecessary logging and rendering work in Release builds.</li>
+    <li>Improved consistency when pasting plain text, rich text, and images into the target application.</li>
+  </ul>
+  <div class="notice">
+    <strong>Important notice</strong>
+    <p>This version introduces a new image storage format. On first launch, clipboard history and custom lists from the previous version will be reset once. Your license and application settings will remain available.</p>
+  </div>
+  <h2>Requirements</h2>
+  <ul>
+    <li>macOS 13.5 or later.</li>
+    <li>Accessibility Permission is still required for paste and Queue Copy/Paste functionality.</li>
+  </ul>
+</body>
+</html>
